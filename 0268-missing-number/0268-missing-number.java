@@ -1,13 +1,18 @@
 class Solution {
     public int missingNumber(int[] nums) {
-        int n = nums.length;
-        int expected_sum = n*(n+1)/2;
-        int actual_sum=0;
 
-        for(int i = 0; i<nums.length;i++){
-            actual_sum+=nums[i];
+        int result = 0;
+
+        // XOR complete range
+        for (int i = 0; i <= nums.length; i++) {
+            result = result ^ i;
         }
 
-        return expected_sum-actual_sum;
+        // XOR array elements
+        for (int i = 0; i < nums.length; i++) {
+            result = result ^ nums[i];
+        }
+
+        return result;
     }
 }
