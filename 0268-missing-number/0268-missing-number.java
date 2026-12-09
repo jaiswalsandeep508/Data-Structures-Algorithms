@@ -1,10 +1,23 @@
 class Solution {
     public int missingNumber(int[] nums) {
-        int len = nums.length;
-        int sum = 0;
-        for(int num : nums) {
-            sum += num;
+
+        for (int i = 0; i <= nums.length; i++) {
+
+            boolean found = false;
+
+            for (int j = 0; j < nums.length; j++) {
+
+                if (i == nums[j]) {
+                    found = true;
+                    break;
+                }
+            }
+
+            if (!found) {
+                return i;
+            }
         }
-        return len*(len+1)/2-sum;
+
+        return -1;
     }
 }
