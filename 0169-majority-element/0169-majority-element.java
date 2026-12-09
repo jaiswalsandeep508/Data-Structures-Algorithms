@@ -3,17 +3,19 @@ class Solution {
         int ele = nums[0];
         int freq = 1;
 
-        for(int i=1;i<nums.length;i++){
+        for(int i = 1; i < nums.length; i++) {
             if(nums[i] == ele) {
                 freq++;
             } else {
-                if(freq == 1){
+                freq--;
+
+                if(freq == 0) {
                     ele = nums[i];
-                } else {
-                    freq--;
+                    freq = 1;
                 }
             }
         }
+
         return ele;
-    }    
+    }
 }
