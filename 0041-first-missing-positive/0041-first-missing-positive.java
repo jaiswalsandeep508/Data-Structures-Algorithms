@@ -1,21 +1,34 @@
 class Solution {
     public int firstMissingPositive(int[] nums) {
-        
-        Set<Integer> set = new HashSet<>();
+        int n = nums.length;
 
-        for(int i = 0; i < nums.length; i++) {
-            set.add(nums[i]);
+        // Step 1: Replace invalid numbers
+        for(int i = 0; i < n; i++) {
+            if(nums[i] <= 0 || nums[i] > n) {
+                nums[i] = n + 1;
+            }
         }
 
-        for(int i = 1; i <= nums.length + 1; i++) {
-            if(!set.contains(i)) {
-                return i;
+        // Step 2: Sign marking
+        for(int i = 0; i < n; i++) {
+            int num = Math.abs(nums[i]);
+
+            if(num <= n) {
+                int index = num - 1;
+
+                if(nums[index] > 0) {
+                    nums[index] = -nums[index];
+                }
             }
-        }  
+        }
 
-        return -1;  
+        // Step 3: Find first positive number
+        for(int i = 0; i < n; i++) {
+            if(nums[i] > 0) {
+                return i + 1;
+            }
+        }
 
+        return n + 1;
     }
-
-        
 }
