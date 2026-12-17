@@ -18,6 +18,3 @@ class Solution {
     }
 }
 
-// [2,3,1,2,4,3]
-// sum=8  right =4
-
