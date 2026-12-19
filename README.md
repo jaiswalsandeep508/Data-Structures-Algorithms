@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0643-maximum-average-subarray-i](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0643-maximum-average-subarray-i) |
+| [1004-max-consecutive-ones-iii](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Trie
 |  |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0367-valid-perfect-square) |
+| [1004-max-consecutive-ones-iii](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -328,9 +330,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0238-product-of-array-except-self) |
+| [1004-max-consecutive-ones-iii](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0643-maximum-average-subarray-i) |
+| [1004-max-consecutive-ones-iii](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
