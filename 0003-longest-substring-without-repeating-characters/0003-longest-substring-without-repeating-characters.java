@@ -1,6 +1,6 @@
 class Solution {
     public int lengthOfLongestSubstring(String s) {
-        int maxLength = 0;
+        int maxLength = Integer.MIN_VALUE;
         int left = 0;
 
         if(s.length() == 0) return 0;
