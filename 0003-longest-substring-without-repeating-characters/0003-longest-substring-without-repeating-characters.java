@@ -3,7 +3,7 @@ class Solution {
         int maxLength = 0;
         int left = 0;
 
-        // if(s.length() == 0) return 0;
+        if(s.length() == 0) return 0;
 
         Set<Character> set = new HashSet<>();
 
