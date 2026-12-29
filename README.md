@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0507-perfect-number) |
+| [1903-largest-odd-number-in-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/1903-largest-odd-number-in-string) |
 ## String
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0434-number-of-segments-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0567-permutation-in-string) |
+| [1903-largest-odd-number-in-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
 | ------- |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0011-container-with-most-water) |
+| [1903-largest-odd-number-in-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/1903-largest-odd-number-in-string) |
 ## Matrix
 |  |
 | ------- |
