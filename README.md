@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0567-permutation-in-string) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Math
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0424-longest-repeating-character-replacement) |
 | [0434-number-of-segments-in-a-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0434-number-of-segments-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/1903-largest-odd-number-in-string) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0451-sort-characters-by-frequency) |
 ## Tree
 |  |
 | ------- |
@@ -293,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0451-sort-characters-by-frequency) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -359,4 +363,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/jaiswalsandeep508/Data-Structures-Algorithms/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
