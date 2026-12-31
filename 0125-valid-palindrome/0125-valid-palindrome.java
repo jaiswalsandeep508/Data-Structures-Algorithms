@@ -8,7 +8,7 @@ class Solution {
 
     public boolean isPalindromecheck(String s, int left, int right) {
 
-        if(left>right) {
+        if(left>=right) {
             return true;
         }
 
